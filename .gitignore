@@ -31,6 +31,7 @@ yarn-error.*
 *.pem
 
 # local env files
+.env
 .env*.local
 
 # typescript
@@ -39,3 +40,13 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# Auto-added ignore rules
+**/.DS_Store
+**/node_modules/
+.env.*
+!.env.example
+build/
+.gradle/
+**/.gradle/
+package/android/.gradle/
